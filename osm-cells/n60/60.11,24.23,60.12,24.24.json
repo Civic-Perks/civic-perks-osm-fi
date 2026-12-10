@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.11,"west":24.23,"north":60.12,"east":24.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/562435798",60.1164,24.23964,"","public_transport/platform"],["node/5422138691",60.11644,24.23944,"Siuntiontie","highway/bus_stop"]]}

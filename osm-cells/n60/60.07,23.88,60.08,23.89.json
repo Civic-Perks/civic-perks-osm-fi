@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.07,"west":23.88,"north":60.08,"east":23.89},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10973833543",60.07594,23.8832,"Västankvarn","highway/bus_stop"],["way/1133985737",60.07656,23.88916,"Västankvarns skola","amenity/school"]]}

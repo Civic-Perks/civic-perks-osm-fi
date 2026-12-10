@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.24,"west":25.38,"north":65.25,"east":25.39},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/766503555",65.24008,25.38388,"","amenity/parking"],["node/380359379",65.2401,25.38869,"","tourism/picnic_site"]]}

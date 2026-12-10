@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.04,"west":22.91,"north":60.05,"east":22.92},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/979779394",60.04109,22.91457,"","man_made/pier"],["node/3540056335",60.0413,22.91476,"Ulkoluoto","amenity/ferry_terminal"]]}

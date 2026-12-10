@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.79,"west":26.25,"north":64.8,"east":26.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/612772576",64.79136,26.25583,"Harjupelto","landuse/farmyard"],["node/10162232710",64.79685,26.25627,"NIskalantie","highway/bus_stop"]]}

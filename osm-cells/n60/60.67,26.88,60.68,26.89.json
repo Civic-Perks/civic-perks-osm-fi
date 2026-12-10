@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.67,"west":26.88,"north":60.68,"east":26.89},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3157559342",60.67535,26.88008,"","public_transport/stop_position"],["node/3157559344",60.67603,26.88009,"Suurimäki P","highway/bus_stop"]]}

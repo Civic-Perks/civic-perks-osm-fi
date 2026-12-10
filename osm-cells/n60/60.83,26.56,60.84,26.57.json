@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.83,"west":26.56,"north":60.84,"east":26.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3141461993",60.83031,26.56391,"","public_transport/stop_position"],["node/1117131667",60.83036,26.56381,"Porali L","highway/bus_stop"]]}

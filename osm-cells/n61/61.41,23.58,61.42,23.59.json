@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.41,"west":23.58,"north":61.42,"east":23.59},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/965032239",61.41013,23.58061,"","aeroway/taxiway"],["node/1963028605",61.41071,23.58716,"","aeroway/navigationaid"]]}

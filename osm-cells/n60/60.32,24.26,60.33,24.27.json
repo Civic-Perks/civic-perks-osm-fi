@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.32,"west":24.26,"north":60.33,"east":24.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6241403579",60.32014,24.26306,"Tervasuontie I","highway/bus_stop"],["way/1018686391",60.32057,24.26986,"","amenity/parking"]]}

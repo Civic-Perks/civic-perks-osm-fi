@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.26,"west":21.69,"north":60.27,"east":21.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8968187601",60.26121,21.69584,"Järvsor","amenity/ferry_terminal"],["way/25719907",60.26615,21.69436,"Lillholm","natural/coastline"]]}

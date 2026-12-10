@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.43,"west":24.33,"north":60.44,"east":24.34},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/862081489",60.43399,24.33277,"Kirjavanjärven silta","man_made/bridge"],["node/6241408717",60.43949,24.33063,"Tapola E","highway/bus_stop"]]}

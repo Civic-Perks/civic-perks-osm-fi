@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.47,"west":28.15,"north":64.48,"east":28.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/672518000",64.47536,28.15197,"Heikkisenjoki P","highway/bus_stop"],["way/574136541",64.47615,28.15358,"","amenity/parking"]]}

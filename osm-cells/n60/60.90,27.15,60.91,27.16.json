@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.9,"west":27.15,"north":60.91,"east":27.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3152314812",60.90273,27.15803,"","public_transport/stop_position"],["node/3152314809",60.90282,27.15801,"Loikalantie L","highway/bus_stop"]]}

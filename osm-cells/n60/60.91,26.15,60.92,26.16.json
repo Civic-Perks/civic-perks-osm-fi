@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.91,"west":26.15,"north":60.92,"east":26.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4788870381",60.91915,26.15904,"","public_transport/stop_position"],["node/808495680",60.91922,26.15902,"Hiisiö","highway/bus_stop"]]}

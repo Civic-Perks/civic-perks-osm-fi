@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":66.84,"west":24.01,"north":66.85,"east":24.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/34408524",66.84067,24.01504,"","amenity/parking"],["node/6270904804",66.84177,24.01825,"Kolarintie 51","highway/bus_stop"]]}

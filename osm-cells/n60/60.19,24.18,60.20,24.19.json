@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.19,"west":24.18,"north":60.2,"east":24.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5422050623",60.19778,24.18944,"Suitiannummentie","highway/bus_stop"],["way/562423207",60.19792,24.18937,"","public_transport/platform"]]}

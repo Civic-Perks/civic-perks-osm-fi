@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.75,"west":22.42,"north":60.76,"east":22.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1006837660",60.75255,22.42927,"Vitikistö","landuse/farmland"],["node/6259582406",60.75774,22.42974,"Harinen E","highway/bus_stop"]]}

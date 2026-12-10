@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":67.42,"west":26.55,"north":67.43,"east":26.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/975472369",67.42964,26.55469,"","amenity/parking"],["node/6270906249",67.42989,26.55607,"Siilastie 4","highway/bus_stop"]]}

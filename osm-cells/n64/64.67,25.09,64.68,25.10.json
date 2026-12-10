@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.67,"west":25.09,"north":64.68,"east":25.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/634278456",64.67,25.09644,"Ruukki sähköasema","barrier/fence"],["node/9286480477",64.67181,25.09995,"","man_made/wastewater_plant"]]}

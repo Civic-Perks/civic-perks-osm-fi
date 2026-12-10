@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.83,"west":25.71,"north":60.84,"east":25.72},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2385195157",60.83258,25.71965,"Villintie P","highway/bus_stop"],["way/229984812",60.83258,25.71965,"","public_transport/platform"]]}

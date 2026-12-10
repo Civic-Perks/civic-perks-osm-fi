@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.27,"west":22.39,"north":60.28,"east":22.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/784189451",60.27165,22.3922,"Bollsta","landuse/farmland"],["node/6259552515",60.27396,22.39277,"Källviksvägen","highway/bus_stop"]]}

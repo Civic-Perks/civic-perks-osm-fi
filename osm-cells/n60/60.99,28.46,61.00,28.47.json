@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.99,"west":28.46,"north":61,"east":28.47},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6259629372",60.99052,28.46069,"Nuijamaantie 1259","highway/bus_stop"],["way/173383486",60.99135,28.46106,"Mäkitalo","landuse/orchard"]]}

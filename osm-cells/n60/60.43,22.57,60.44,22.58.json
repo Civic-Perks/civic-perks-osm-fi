@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.43,"west":22.57,"north":60.44,"east":22.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12784339261",60.43453,22.57941,"","public_transport/stop_position"],["node/6259566757",60.4346,22.57939,"Tammisilta","highway/bus_stop"]]}

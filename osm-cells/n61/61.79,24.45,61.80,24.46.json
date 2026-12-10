@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.79,"west":24.45,"north":61.8,"east":24.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/592782492",61.79079,24.45719,"Kirkonkylän koulu","amenity/school"],["node/6270950128",61.79096,24.45498,"Kopsamo","highway/bus_stop"]]}

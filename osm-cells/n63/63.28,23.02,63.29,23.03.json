@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":63.28,"west":23.02,"north":63.29,"east":23.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/703354118",63.28582,23.02347,"Pirttinen","landuse/residential"],["node/6259663254",63.28585,23.02405,"Pirttinen","highway/bus_stop"]]}

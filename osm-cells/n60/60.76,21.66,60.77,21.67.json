@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.76,"west":21.66,"north":60.77,"east":21.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6180804337",60.76267,21.66874,"Palsantie L","highway/bus_stop"],["way/1445276528",60.76673,21.6675,"Mattila","landuse/residential"]]}

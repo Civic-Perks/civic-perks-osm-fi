@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.65,"west":27.26,"north":60.66,"east":27.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5199735904",60.65873,27.26191,"","amenity/parking"],["node/6270888141",60.65973,27.26075,"Paijärventie 221 ( P)","highway/bus_stop"]]}

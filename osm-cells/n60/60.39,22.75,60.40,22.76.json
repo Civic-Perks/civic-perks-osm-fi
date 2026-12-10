@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.39,"west":22.75,"north":60.4,"east":22.76},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14315037638",60.39677,22.75731,"","amenity/bicycle_parking"],["node/6259560717",60.39696,22.75764,"Huso","highway/bus_stop"]]}

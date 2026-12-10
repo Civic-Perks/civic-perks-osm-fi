@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":66.47,"west":25.61,"north":66.48,"east":25.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6270903023",66.47045,25.61459,"Kemintie 701","highway/bus_stop"],["way/815942049",66.47249,25.61788,"","amenity/parking"]]}

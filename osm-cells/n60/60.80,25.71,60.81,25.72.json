@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.8,"west":25.71,"north":60.81,"east":25.72},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/825222649",60.80186,25.71802,"","amenity/parking"],["node/4368420139",60.80989,25.71755,"Juonalantie L","highway/bus_stop"]]}

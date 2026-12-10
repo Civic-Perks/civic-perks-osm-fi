@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.8,"west":24.59,"north":60.81,"east":24.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3681046684",60.80042,24.59494,"Korpilontie P","highway/bus_stop"],["way/269150425",60.80388,24.59968,"","amenity/parking"]]}

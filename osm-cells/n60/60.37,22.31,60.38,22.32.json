@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.37,"west":22.31,"north":60.38,"east":22.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3836513306",60.37467,22.31642,"Kuusisto","highway/bus_stop"],["way/802387010",60.37687,22.31465,"","amenity/parking"]]}

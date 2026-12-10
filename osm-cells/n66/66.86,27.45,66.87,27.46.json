@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":66.86,"west":27.45,"north":66.87,"east":27.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/683572165",66.86229,27.45133,"","amenity/parking"],["node/4013366358",66.86958,27.4504,"Luokanaapa","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.78,"west":25.04,"north":60.79,"east":25.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6270849989",60.78182,25.04021,"Selkäinmäki P","highway/bus_stop"],["way/1261928571",60.78728,25.04349,"","leisure/park"]]}

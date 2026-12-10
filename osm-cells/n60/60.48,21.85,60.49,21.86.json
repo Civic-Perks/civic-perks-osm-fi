@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.48,"west":21.85,"north":60.49,"east":21.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/678254581",60.48156,21.85066,"Karvinen","landuse/farmyard"],["node/6259568294",60.48416,21.85229,"Tanskilantie","highway/bus_stop"]]}

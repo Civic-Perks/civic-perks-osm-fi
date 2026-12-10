@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.64,"west":27.71,"north":65.65,"east":27.72},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6271028206",65.64263,27.71705,"Syötekylä","highway/bus_stop"],["way/837903631",65.64864,27.71482,"","amenity/parking"]]}

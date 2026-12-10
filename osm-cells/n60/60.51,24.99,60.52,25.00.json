@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.51,"west":24.99,"north":60.52,"east":25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1237639328",60.51009,24.99596,"","public_transport/platform"],["node/6241419570",60.51484,24.99078,"Peikkolantie","highway/bus_stop"]]}

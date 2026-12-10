@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.02,"west":30.01,"north":64.03,"east":30.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/797967933",64.02722,30.01319,"Pihlaja","landuse/farmyard"],["node/6259748406",64.02852,30.01996,"Haukela th L","highway/bus_stop"]]}

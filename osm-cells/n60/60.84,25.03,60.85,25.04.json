@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.84,"west":25.03,"north":60.85,"east":25.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6270849629",60.84395,25.03112,"Haminankylä","highway/bus_stop"],["way/847295221",60.84411,25.03272,"","amenity/community_centre"]]}

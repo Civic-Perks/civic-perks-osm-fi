@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.52,"west":25.25,"north":60.53,"east":25.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/769232081",60.52036,25.25756,"","public_transport/platform"],["node/6241418251",60.52045,25.25765,"Humalakorventie I","highway/bus_stop"]]}

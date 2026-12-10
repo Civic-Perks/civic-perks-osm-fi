@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.51,"west":29.25,"north":65.52,"east":29.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5232731453",65.51656,29.25312,"","amenity/toilets"],["way/541046260",65.51658,29.25227,"IsoSomero laavu","amenity/shelter"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":62.36,"west":25.84,"north":62.37,"east":25.85},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/540928639",62.36075,25.8411,"Polkulantie P","highway/bus_stop"],["way/807462507",62.36091,25.846,"Vihtakangas sähköasema","barrier/fence"]]}

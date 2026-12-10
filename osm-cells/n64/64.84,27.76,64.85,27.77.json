@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.84,"west":27.76,"north":64.85,"east":27.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/568715105",64.84978,27.76566,"","amenity/parking"],["node/6259752703",64.84994,27.76506,"Leipivaara E","highway/bus_stop"]]}

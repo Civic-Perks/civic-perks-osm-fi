@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":66.45,"west":23.69,"north":66.46,"east":23.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/831364100",66.45535,23.69798,"","amenity/parking"],["node/6270895238",66.45894,23.69063,"Mellanpalo","highway/bus_stop"]]}

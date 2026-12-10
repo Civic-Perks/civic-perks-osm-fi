@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.44,"west":23.23,"north":60.45,"east":23.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/894075774",60.44938,23.23843,"Perttelin VPK","amenity/fire_station"],["node/5050034342",60.44969,23.23876,"Kaivola I","highway/bus_stop"]]}

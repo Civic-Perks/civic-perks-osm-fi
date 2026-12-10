@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":62.27,"west":26.33,"north":62.28,"east":26.34},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/929338123",62.27638,26.33154,"","amenity/parking"],["node/366551232",62.27995,26.33757,"Vuokonmaa E","highway/bus_stop"]]}

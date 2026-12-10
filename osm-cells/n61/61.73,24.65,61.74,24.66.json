@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.73,"west":24.65,"north":61.74,"east":24.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1390118021",61.73537,24.65629,"","amenity/post_box"],["node/6270953682",61.7357,24.65758,"Talviaistentie 145 L","highway/bus_stop"]]}

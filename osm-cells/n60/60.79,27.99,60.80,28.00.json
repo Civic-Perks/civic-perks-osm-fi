@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.79,"west":27.99,"north":60.8,"east":28},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1451053659",60.79935,27.99911,"","amenity/fire_station"],["node/13084386826",60.79942,27.99923,"Ylämaan väestöhälytin","emergency/siren"]]}

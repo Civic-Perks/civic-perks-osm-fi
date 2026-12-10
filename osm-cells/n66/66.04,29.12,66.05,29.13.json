@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":66.04,"west":29.12,"north":66.05,"east":29.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6447531520",66.04101,29.12883,"","public_transport/stop_position"],["node/5469620842",66.04105,29.12892,"Rantalahti L","highway/bus_stop"]]}

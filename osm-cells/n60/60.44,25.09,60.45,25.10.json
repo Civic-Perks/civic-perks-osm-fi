@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.44,"west":25.09,"north":60.45,"east":25.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11405691226",60.44587,25.09886,"Erkinkuja","highway/bus_stop"],["way/20298016",60.4484,25.09767,"","amenity/parking"]]}

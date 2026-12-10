@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":66.28,"west":23.69,"north":66.29,"east":23.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/429664949",66.28085,23.69166,"","amenity/parking"],["node/301423705",66.28761,23.69436,"Pysäkkitie","railway/level_crossing"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":65.3,"west":25.7,"north":65.31,"east":25.71},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1326046505",65.30375,25.7029,"Martimo sähköasema","barrier/fence"],["node/6271026812",65.30714,25.70013,"Autiontie P","highway/bus_stop"]]}

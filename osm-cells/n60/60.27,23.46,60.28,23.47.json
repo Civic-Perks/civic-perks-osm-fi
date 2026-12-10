@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.27,"west":23.46,"north":60.28,"east":23.47},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/319740330",60.27381,23.46356,"Kisko sähköasema","barrier/fence"],["node/6259560768",60.27944,23.46593,"Viiari L","highway/bus_stop"]]}

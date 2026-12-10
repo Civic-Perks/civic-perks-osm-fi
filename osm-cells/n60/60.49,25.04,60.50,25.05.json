@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.49,"west":25.04,"north":60.5,"east":25.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/826492869",60.49945,25.04948,"","public_transport/platform"],["node/6241417285",60.49978,25.04969,"Purola","highway/bus_stop"]]}

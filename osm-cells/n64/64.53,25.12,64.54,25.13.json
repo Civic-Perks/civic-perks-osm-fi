@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.53,"west":25.12,"north":64.54,"east":25.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1007803838",64.53293,25.12525,"","amenity/parking"],["node/5906495220",64.53451,25.12944,"Jurpanperä E","highway/bus_stop"]]}

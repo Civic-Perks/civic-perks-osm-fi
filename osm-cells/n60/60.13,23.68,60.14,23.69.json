@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.13,"west":23.68,"north":60.14,"east":23.69},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5767613478",60.13485,23.6893,"","amenity/post_box"],["node/6241404819",60.13552,23.68967,"Backgränd","highway/bus_stop"]]}

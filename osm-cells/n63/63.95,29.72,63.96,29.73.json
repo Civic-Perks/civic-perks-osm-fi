@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":63.95,"west":29.72,"north":63.96,"east":29.73},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/803440953",63.95268,29.725,"Karppila","landuse/farmyard"],["node/6259748437",63.95303,29.72047,"Karppila E","highway/bus_stop"]]}

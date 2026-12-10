@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.76,"west":22.11,"north":60.77,"east":22.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6259577769",60.76872,22.11179,"Vehmalainen","highway/bus_stop"],["way/1073401169",60.76902,22.11573,"Paavola","landuse/farmyard"]]}

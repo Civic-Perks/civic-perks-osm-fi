@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.92,"west":25.78,"north":64.93,"east":25.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/149947993",64.92814,25.78118,"Petäjäsaari","landuse/forest"],["node/6271014843",64.92973,25.78985,"Tervaojantie E","highway/bus_stop"]]}

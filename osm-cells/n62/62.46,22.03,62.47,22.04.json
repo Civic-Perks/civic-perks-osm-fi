@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":62.46,"west":22.03,"north":62.47,"east":22.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1216093393",62.46661,22.03015,"","amenity/parking"],["node/1151041800",62.46894,22.03122,"Kainasto I","highway/bus_stop"]]}

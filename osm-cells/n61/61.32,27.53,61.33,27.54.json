@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":61.32,"west":27.53,"north":61.33,"east":27.54},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1700388850",61.32209,27.53413,"","amenity/post_box"],["way/157774184",61.32211,27.53407,"","amenity/parking"]]}

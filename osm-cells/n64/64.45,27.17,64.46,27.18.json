@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.45,"west":27.17,"north":64.46,"east":27.18},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5252753877",64.45312,27.1724,"","amenity/toilets"],["way/1431745850",64.45332,27.17411,"Kuoston Säippä","amenity/shelter"]]}

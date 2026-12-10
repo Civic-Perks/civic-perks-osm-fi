@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.56,"west":27.54,"north":60.57,"east":27.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14355420344",60.56855,27.54756,"","public_transport/stop_position"],["node/6270888176",60.56862,27.54751,"Harjula L","highway/bus_stop"]]}

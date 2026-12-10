@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.21,"west":24.08,"north":60.22,"east":24.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7035157278",60.21593,24.08852,"Dansbackantie","highway/bus_stop"],["way/752904268",60.21603,24.08849,"","public_transport/platform"]]}

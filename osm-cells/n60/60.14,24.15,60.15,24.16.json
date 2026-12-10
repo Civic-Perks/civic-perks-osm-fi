@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.14,"west":24.15,"north":60.15,"east":24.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7035125313",60.14522,24.15682,"Göksintie","highway/bus_stop"],["way/752901023",60.14591,24.15708,"","public_transport/platform"]]}

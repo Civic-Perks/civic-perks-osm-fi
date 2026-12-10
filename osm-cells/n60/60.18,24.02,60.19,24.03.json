@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.18,"west":24.02,"north":60.19,"east":24.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2485530405",60.1827,24.02928,"Kokkila th","highway/bus_stop"],["way/552356519",60.18273,24.0294,"","public_transport/platform"]]}

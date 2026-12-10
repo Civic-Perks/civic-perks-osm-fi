@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":69.75,"west":27.02,"north":69.76,"east":27.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/703845593",69.75731,27.02145,"","amenity/parking"],["node/9459051149",69.75797,27.02038,"Kevo","highway/bus_stop"]]}

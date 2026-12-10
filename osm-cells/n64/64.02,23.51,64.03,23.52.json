@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":64.02,"west":23.51,"north":64.03,"east":23.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6270856596",64.02163,23.51156,"Lassinmäentie I","highway/bus_stop"],["way/534402671",64.02183,23.51002,"","amenity/clinic"]]}

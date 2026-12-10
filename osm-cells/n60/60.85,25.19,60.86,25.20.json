@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":60.85,"west":25.19,"north":60.86,"east":25.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/133631878",60.85093,25.19068,"Juholanmäki","landuse/residential"],["node/539471472",60.85275,25.19153,"Juholanmäki","highway/bus_stop"]]}
